@@ -15,3 +15,9 @@ Poi entra con lo stesso account Google su tutti e due.
 - Dashboard per anno, mese e categoria
 - Spese ricorrenti da confermare con un tocco
 - Assistente a cui chiedi le modifiche a voce, per esempio "sposta internet di ieri al 7 dicembre"
+
+---
+
+Creata da **Space.App.It** · Space.App.It@gmail.com
+
+© 2026 Space.App.It · Tutti i diritti riservati
